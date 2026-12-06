@@ -19,7 +19,7 @@ Validation sur matériel (TI CC1352P7 et STM32F769) :
 ## Contenu
 
 ```
-Rapport/Travail de Bachelor (TB)/
+Travail de Bachelor (TB)/
 ├── main.typ                              # Point d'entrée du rapport
 ├── vars.typ                              # Titre, auteur, superviseur, résumé
 ├── chapters/                             # Chapitres (introduction, cahier des charges, planification,
@@ -38,7 +38,7 @@ Rapport/Travail de Bachelor (TB)/
 Le rapport est écrit en [Typst](https://typst.app). Il utilise le paquet `@preview/oxdraw`, téléchargé automatiquement.
 
 ```sh
-cd "Rapport/Travail de Bachelor (TB)"
+cd "Travail de Bachelor (TB)"
 typst compile main.typ TRAVAIL_BACHELOR_DELAY_BENOIT.pdf
 typst compile affiche/main.typ affiche/Affiche_DELAY_BENOIT.pdf
 ```
